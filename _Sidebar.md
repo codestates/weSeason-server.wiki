@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/weSeason-server/wiki/%F0%9F%8F%9A)
+- [홈]()
 - 팀
   - [Worklog]()
   - [Team Rule](https://github.com/codestates/weSeason-server/wiki/%F0%9F%99%86%E2%80%8D%E2%99%80%EF%B8%8F)
