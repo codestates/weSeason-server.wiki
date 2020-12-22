@@ -3,7 +3,7 @@
 - [홈](https://github.com/codestates/Memory.log-Client/wiki)
 - 팀
   - [Worklog](https://github.com/codestates/Memory.log-Client/wiki/✏️)
-  - [Team Rule](https://github.com/codestates/Memory.log-Client/wiki/🛠)
+  - [Team Rule](https://github.com/codestates/weSeason-server/wiki/Team-Rule/🛠)
 - 기획
   - [Requirements](https://github.com/codestates/Memory.log-Client/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Memory.log-Client/wiki/DB-Schema)
