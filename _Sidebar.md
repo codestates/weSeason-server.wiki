@@ -1,7 +1,7 @@
 - [홈]()
 - 팀
   - [Worklog]()
-  - [Team Rule](https://github.com/codestates/weSeason-server/wiki/Team-Rule)
+  - [Team Rule](https://github.com/codestates/weSeason-server/wiki/🛠)
 - 기획
   - [Requirements]()
   - [DB schema]()
