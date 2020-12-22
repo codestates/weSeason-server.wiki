@@ -1,5 +1,3 @@
-###  Pages 13
-
 - [홈]()
 - 팀
   - [Worklog]()
@@ -15,5 +13,3 @@
   - [FlowChart]()
 - [기술 레퍼런스]()
 - [SideBar Guide Reference]()
-
-##### Clone this wiki locally
