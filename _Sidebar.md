@@ -10,6 +10,6 @@
   - [UI Design]()
   - [Final App View]()
   - [API]()
-  - [FlowChart](https://github.com/codestates/weSeason-server/wiki/client-workflow-%F0%9F%A4%A4)
+  - [FlowChart](https://github.com/codestates/weSeason-server/wiki/client-workflow%F0%9F%A4%A4)
 - [기술 레퍼런스]()
 - [SideBar Guide Reference]()
