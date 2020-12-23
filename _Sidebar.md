@@ -8,7 +8,7 @@
 
   - [Wireframe](https://github.com/codestates/weSeason-server/wiki/figma-link)
 
-  - [API](https://github.com/codestates/weSeason-server/wiki/api-link)
+  - [API](https://github.com/codestates/weSeason-server/wiki/server-workflow%F0%9F%A4%A4)
   - [FlowChart](https://github.com/codestates/weSeason-server/wiki/client-workflow%F0%9F%A4%A4)
   - [Prototype(추후공개)]()
   - [UI Design(추후공개)]()
