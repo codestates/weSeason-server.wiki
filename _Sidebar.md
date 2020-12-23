@@ -9,7 +9,7 @@
   - [Wireframe]()
   - [UI Design]()
   - [Final App View]()
-  - [API](https://app.gitbook.com/@mrsimplelife/s/weseason/)
+  - [API](https://github.com/codestates/weSeason-server/wiki/api-link)
   - [FlowChart](https://github.com/codestates/weSeason-server/wiki/client-workflow%F0%9F%A4%A4)
 - [기술 레퍼런스]()
 - [SideBar Guide Reference]()
