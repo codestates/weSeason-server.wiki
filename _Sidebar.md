@@ -5,11 +5,13 @@
 - 기획
   - [Requirements](https://github.com/codestates/weSeason-server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
   - [DB schema](https://github.com/codestates/weSeason-server/wiki/Schema-%F0%9F%A5%9A)
-  - [Prototype]()
-  - [Wireframe]()
-  - [UI Design]()
-  - [Final App View]()
+
+  - [Wireframe](https://github.com/codestates/weSeason-server/wiki/figma-link)
+
   - [API](https://github.com/codestates/weSeason-server/wiki/api-link)
   - [FlowChart](https://github.com/codestates/weSeason-server/wiki/client-workflow%F0%9F%A4%A4)
+  - [Prototype(추후공개)]()
+  - [UI Design(추후공개)]()
+  - [Final App View(추후공개)]()
 - [기술 레퍼런스]()
 - [SideBar Guide Reference]()
