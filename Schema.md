@@ -1,1 +1,1 @@
-[11.pdf](https://github.com/codestates/weSeason-server/files/5732722/11.pdf)
+<img width="977" alt="client  마이페이지" src="https://github.com/codestates/weSeason-server/files/5732722/11.pdf">
