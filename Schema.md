@@ -1,1 +1,0 @@
-<img width="687" alt="server  schema" src="https://github.com/codestates/weSeason-server/files/5732804/11.pdf">
