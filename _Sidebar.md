@@ -4,7 +4,7 @@
   - [Team Rule](https://github.com/codestates/weSeason-server/wiki/%F0%9F%99%86%E2%80%8D%E2%99%80%EF%B8%8F)
 - 기획
   - [Requirements]()
-  - [DB schema]()
+  - [DB schema](https://github.com/codestates/weSeason-server/wiki/Schema-%F0%9F%A5%9A)
   - [Prototype]()
   - [Wireframe]()
   - [UI Design]()
