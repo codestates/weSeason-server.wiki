@@ -13,5 +13,3 @@
   - [Prototype(추후공개)]()
   - [UI Design(추후공개)]()
   - [Final App View(추후공개)]()
-- [기술 레퍼런스]()
-- [SideBar Guide Reference]()
