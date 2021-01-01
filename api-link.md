@@ -1,1 +1,1 @@
-[weSeason Api](https://app.gitbook.com/@mrsimplelife/s/weseason/)
+[weSeason Api](https://romesway.gitbook.io/weseason-api/)
