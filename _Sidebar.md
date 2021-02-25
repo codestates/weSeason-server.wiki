@@ -1,6 +1,6 @@
 - [홈](https://github.com/codestates/weSeason-server/wiki)
 - 팀
-  - [Worklog]()
+  - [Worklog](https://github.com/codestates/weSeason-server/wiki/work-log)
   - [Team Rule](https://github.com/codestates/weSeason-server/wiki/%F0%9F%99%86%E2%80%8D%E2%99%80%EF%B8%8F)
 - 기획
   - [Requirements](https://github.com/codestates/weSeason-server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
